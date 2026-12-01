@@ -283,7 +283,7 @@ wheels = [
 
 [[package]]
 name = "flexrouter"
-version = "2.3.2"
+version = "2.3.0"
 source = { editable = "." }
 dependencies = [
     { name = "click" },
