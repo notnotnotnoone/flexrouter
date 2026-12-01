@@ -4,7 +4,7 @@ storage flexrouter/keys.py already built for a provider key is exactly
 right for these too: masked everywhere, never re-shown in full, owner-only
 file permissions.
 
-Lookup order matches PLAN-V2.md §1's rule for every key in this app -
+Lookup order matches docs/agents/PLAN-V2.md §1's rule for every key in this app -
 typed into the dashboard (which lands in the keys file) first, the
 environment variable second, first hit wins. Before this module existed,
 AA_API_KEY only ever read the environment, which quietly broke that rule

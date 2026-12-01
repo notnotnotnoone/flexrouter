@@ -3,7 +3,7 @@ same vocabulary. This is the only place that translates between them.
 
 The owner's word for a group of models is "bucket" and settings files write
 `buckets:`, but the internal field is still `FlexConfig.tiers` and the public
-parameter is still `tier` (see the Bucket entry in CONTEXT.md and ADR 0009).
+parameter is still `tier` (see the Bucket entry in docs/agents/CONTEXT.md and ADR 0009).
 That split is deliberately confined to this module: everything outward-facing
 here says bucket, and the one string handed back is called a tier by its
 caller.
