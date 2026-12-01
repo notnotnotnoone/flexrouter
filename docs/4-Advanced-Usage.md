@@ -316,7 +316,9 @@ Opens `http://localhost:4891`. The pages, in menu order:
 
 - **Overview**: the Get started card (until you hide it), one line saying
   whether things are fine, the same status counts as the Status page, who
-  answered hour by hour, buckets, providers, recent requests and latency.
+  answered hour by hour, buckets (on a log scale, so one busy bucket doesn't
+  flatten the rest; a bucket with no requests shows a dash), providers, recent
+  requests and latency.
 - **Providers & keys**: add a provider, paste and **Test** a key, and edit
   or remove keys. Removing a key offers **Undo** for a few seconds instead of
   asking first.
@@ -325,13 +327,22 @@ Opens `http://localhost:4891`. The pages, in menu order:
   and **Find rate limits with AI**, plus the folded "Not chat models yet" list.
 - **Buckets**: each bucket's models in the order they'd be picked. Drag a
   model onto a bucket (or tap it, then tap the bucket; or press Enter twice)
-  to add it there. **Try it** sends one small request through the bucket.
+  to add it there. To take a model out of one bucket, drag its row out of
+  that bucket's box, or select the row and press Delete; **Undo** in the toast
+  puts it back. The model stays in every other bucket. **Try it** sends one
+  small request through the bucket.
 - **Requests**: every request, newest first. Press one for its sheet: the
   model that answered, the Thinking, what you sent and the reply (see
   [Saved conversations](#saved-conversations)), and every model tried first,
   with the provider's words and the time spent waiting.
-- **Playground**: chat through any bucket or model, with the reasoning in a
-  folded Thinking section and replies rendered as markdown.
+- **Chat** (formerly the Playground; `/playground` still redirects here): chat
+  through any bucket or model, with the reasoning in a folded Thinking section
+  and replies rendered as markdown. Chats are saved on this machine in
+  `state/chats/` (the 200 most recent are kept) and listed on the left, where
+  you can search, rename, delete (with Undo) and export one as Markdown. Stop
+  ends a reply early, Regenerate and Edit redo the last turn, and Copy works on
+  each message and code block. Stopping a reply does not count against the
+  model.
 - **Status**: every model's one status. Needs you on top, one sentence and
   one button each; Struggling and Busy with a countdown; Not sure; Ready and
   Off folded away. Press a row for what the provider actually said.

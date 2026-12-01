@@ -265,7 +265,7 @@ settings:
 
 | Field | Type | Default | Description |
 |-------|------|---------|-------------|
-| `state_dir` | string | `.flexrouter/` | Where logs, traces, conversations and learned state are written |
+| `state_dir` | string | `.flexrouter/` | Where logs, traces, conversations, saved chats and learned state are written |
 | `window_seconds` | int | 60 | Duration of the sliding window for RPM/TPM tracking |
 | `failover_budget_seconds` | number | 30 | "Give up after": how long a request keeps trying other models in its bucket |
 | `session_ttl_minutes` | int | 30 | Time before a sticky session expires |

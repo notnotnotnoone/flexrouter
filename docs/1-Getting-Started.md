@@ -114,7 +114,7 @@ llama-3.1-8b? **[Use llama-3.1-8b]**".
 The card's last step has **Copy Python** and **Copy curl** buttons. The
 address is `http://localhost:4891/v1`, and the "model" is the name of a
 bucket, such as `fast`. The step ticks when your app's first request
-arrives. Requests you send from the dashboard's own Playground don't count.
+arrives. Requests you send from the dashboard's own Chat page don't count.
 
 ---
 

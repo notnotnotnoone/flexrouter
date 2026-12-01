@@ -383,9 +383,9 @@ The same router, in your terminal, split into four tabs — and it works whether
 | **Overview** | The Get started checklist, whether things are fine, who answered hour by hour, buckets, providers, recent requests |
 | **Providers & keys** | Add a provider, paste and Test its keys |
 | **Models** | Every model's status, score and answer rate; Add / Rank / Find rate limits with AI |
-| **Buckets** | Each bucket's order; drag a model onto a bucket; Try it |
+| **Buckets** | Each bucket's order; drag a model onto a bucket or out of it; Try it |
 | **Requests** | Every request; press one for the prompt, reply, thinking and every model tried |
-| **Playground** | Chat with any bucket or model |
+| **Chat** | Chat with any bucket or model, with saved chat history |
 | **Status** | Every model's one status, one fix button each, and Test all |
 | **Allowance** | Free-tier headroom per provider, on each provider's own clock |
 | **Settings** | Every setting in plain words, backup and restore, the Danger zone |

@@ -659,7 +659,7 @@ Same as `flexrouter serve`, but also opens the dashboard in your browser for you
 - With `--log`: writes a server activity log (`flexrouter.log` in the state directory) and adds a **Logs** page to the dashboard, under *System*, that tails it live (see [Logging and the Logs page](4-Advanced-Usage.md#logging-and-the-logs-page))
 
 **Pages:** Overview (with the Get started card), Providers & keys, Models,
-Buckets, Requests, Playground, Status, Allowance, Settings, and Logs with
+Buckets, Requests, Chat, Status, Allowance, Settings, and Logs with
 `--log`. See [Dashboard: Live Monitoring](4-Advanced-Usage.md#dashboard-live-monitoring).
 
 ---
