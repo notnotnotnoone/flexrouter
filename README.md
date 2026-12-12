@@ -8,11 +8,47 @@
 
 **Run entirely on free tiers.** Groq, Cerebras, Google AI Studio, OpenRouter's free models, and others each give you a real (if small) free allowance. flexrouter pools them into one address, and when one model's free quota runs dry for the minute, it fails over to the next one instead of stopping or billing you — so your app keeps answering, and you keep paying $0.
 
-[Quickstart](#quickstart) · [Free tier stacking](#free-tier-stacking) · [How routing works](#how-routing-works) · [Dashboard](#dashboard) · [Contributing](#contributing)
+[Quickstart](#quickstart) · [Landing page](https://notnotnotnoone.github.io/) · [See it work](#see-it-work) · [Free tier stacking](#free-tier-stacking) · [How routing works](#how-routing-works) · [Dashboard](#dashboard) · [Contributing](#contributing)
 
 ▶ [Watch the 14-second failover demo](docs/assets/flexrouter-demo-readme.mp4)
 
+Landing page: [notnotnotnoone.github.io](https://notnotnotnoone.github.io/) — the full interactive tour (fake data, same screens as below; source: [`showcase/`](../../showcase)). Keep it as the repo's About website.
+
 </div>
+
+## See it work
+
+The real 2.3.x dashboard against demo data (fake keys) — the same shots as the landing-page tour. No signup needed to look; [run it yourself](#quickstart) to click around.
+
+### Overview — the Get started card ticks itself
+
+![flexrouter dashboard Overview page with the 5-step Get started card](docs/assets/tour/overview.png)
+
+Add a provider → paste its key → add models with AI → test all → point your app at it. Each step ticks itself.
+
+### Buckets — your code asks for names, never model IDs
+
+![flexrouter dashboard Buckets page showing named model buckets with scores](docs/assets/tour/buckets.png)
+
+Each bucket ranks its models by score and spreads load across the best ones; when one hits its per-minute limit, the next takes over ([how routing works](#how-routing-works)).
+
+### Status — failover proof, per model and key
+
+![flexrouter dashboard Status page showing per-model states: Ready, Busy, Struggling, Needs you, Off](docs/assets/tour/status.png)
+
+Every model and key has one status. Rate-limited, slow, or down means skipped and retried on the next best one — mid-outage, not after your app crashes.
+
+### Allowance — what is left of every free tier today
+
+![flexrouter dashboard Allowance page showing remaining free quota per provider and reset times](docs/assets/tour/allowance.png)
+
+Per-provider daily budget caps are enforced before a request goes out — cap a paid fallback at $0 and it is never billed.
+
+### Playground — try a prompt without wiring an app
+
+![flexrouter dashboard Playground page for sending a test prompt through a bucket](docs/assets/tour/playground.png)
+
+Says "hi" to every model once, or run your own prompt through any bucket to watch which model actually answers.
 
 > **Status:** flexrouter is feature-complete and lightly maintained. Bug reports are still welcome. If you need many more providers or features, take a look at [OmniRoute](https://github.com/diegosouzapw/OmniRoute).
 
@@ -111,17 +147,21 @@ Two ways to stretch it further:
 
 ## Install
 
-Not on PyPI yet — install from GitHub for now (the portfolio's `pip install flexrouter` only works after a PyPI publish):
+```bash
+pip install flexrouter
+```
+
+Requires Python 3.11+. You were right, it IS on PyPI (2.3.2 latest) — the old "Not on PyPI yet" line was stale. Isolated install:
+
+```bash
+pipx install flexrouter
+# or: uvx flexrouter doctor
+```
+
+Bleeding edge from GitHub:
 
 ```bash
 pip install git+https://github.com/notnotnotnoone/flexrouter.git
-```
-
-Requires Python 3.11+. Isolated install:
-
-```bash
-pipx install git+https://github.com/notnotnotnoone/flexrouter.git
-# or: uvx --from git+https://github.com/notnotnotnoone/flexrouter.git flexrouter doctor
 ```
 
 ## Where your settings live
