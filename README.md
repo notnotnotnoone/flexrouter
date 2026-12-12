@@ -16,40 +16,6 @@ Landing page: [notnotnotnoone.github.io](https://notnotnotnoone.github.io/) — 
 
 </div>
 
-## See it work
-
-The real 2.3.x dashboard against demo data (fake keys) — the same shots as the landing-page tour. No signup needed to look; [run it yourself](#quickstart) to click around.
-
-### Overview — the Get started card ticks itself
-
-![flexrouter dashboard Overview page with the 5-step Get started card](docs/assets/tour/overview.png)
-
-Add a provider → paste its key → add models with AI → test all → point your app at it. Each step ticks itself.
-
-### Buckets — your code asks for names, never model IDs
-
-![flexrouter dashboard Buckets page showing named model buckets with scores](docs/assets/tour/buckets.png)
-
-Each bucket ranks its models by score and spreads load across the best ones; when one hits its per-minute limit, the next takes over ([how routing works](#how-routing-works)).
-
-### Status — failover proof, per model and key
-
-![flexrouter dashboard Status page showing per-model states: Ready, Busy, Struggling, Needs you, Off](docs/assets/tour/status.png)
-
-Every model and key has one status. Rate-limited, slow, or down means skipped and retried on the next best one — mid-outage, not after your app crashes.
-
-### Allowance — what is left of every free tier today
-
-![flexrouter dashboard Allowance page showing remaining free quota per provider and reset times](docs/assets/tour/allowance.png)
-
-Per-provider daily budget caps are enforced before a request goes out — cap a paid fallback at $0 and it is never billed.
-
-### Playground — try a prompt without wiring an app
-
-![flexrouter dashboard Playground page for sending a test prompt through a bucket](docs/assets/tour/playground.png)
-
-Says "hi" to every model once, or run your own prompt through any bucket to watch which model actually answers.
-
 > **Status:** flexrouter is feature-complete and lightly maintained. Bug reports are still welcome. If you need many more providers or features, take a look at [OmniRoute](https://github.com/diegosouzapw/OmniRoute).
 
 ---
@@ -232,6 +198,40 @@ Prefer to write the settings file by hand? The
 [Config reference](#config-reference) below lists every field. If you're
 writing Python, you can also call flexrouter directly — see
 [Using it directly from Python](#using-it-directly-from-python).
+
+## See it work
+
+The real 2.3.x dashboard against demo data (fake keys) — the same shots as the landing-page tour. This is what the setup above looks like once it's running.
+
+### Overview — the Get started card ticks itself
+
+![flexrouter dashboard Overview page with the 5-step Get started card](docs/assets/tour/overview.png)
+
+Add a provider → paste its key → add models with AI → test all → point your app at it. Each step ticks itself.
+
+### Buckets — your code asks for names, never model IDs
+
+![flexrouter dashboard Buckets page showing named model buckets with scores](docs/assets/tour/buckets.png)
+
+Each bucket ranks its models by score and spreads load across the best ones; when one hits its per-minute limit, the next takes over (see below).
+
+### Status — failover proof, per model and key
+
+![flexrouter dashboard Status page showing per-model states: Ready, Busy, Struggling, Needs you, Off](docs/assets/tour/status.png)
+
+Every model and key has one status. Rate-limited, slow, or down means skipped and retried on the next best one — mid-outage, not after your app crashes.
+
+### Allowance — what is left of every free tier today
+
+![flexrouter dashboard Allowance page showing remaining free quota per provider and reset times](docs/assets/tour/allowance.png)
+
+Per-provider daily budget caps are enforced before a request goes out — cap a paid fallback at $0 and it is never billed.
+
+### Playground — try a prompt without wiring an app
+
+![flexrouter dashboard Playground page for sending a test prompt through a bucket](docs/assets/tour/playground.png)
+
+Says "hi" to every model once, or run your own prompt through any bucket to watch which model actually answers.
 
 ## How routing works
 
