@@ -20,6 +20,23 @@ STARTER_CONFIG = """\
 #
 # Your API keys do NOT belong in here. They live in keys.json next door,
 # locked to your user account. Add one with:  flexrouter keys add <provider>
+#
+# Fastest try (no signup): install Ollama, pull a tiny model, then point
+# flexrouter at it. Example — uncomment to use:
+# providers:
+#   ollama:
+#     base_url: http://localhost:11434/v1
+# buckets:
+#   fast:
+#   - provider: ollama
+#     model: llama3.2:3b
+#     score: 50
+#     rpm: 600
+#     tpm: 10000000
+#     context_window: 131072
+#
+# Or skip the file entirely: `flexrouter dashboard` opens a 5-step setup
+# (add provider -> paste key -> add models with AI -> test all).
 
 settings:
   port: 4891

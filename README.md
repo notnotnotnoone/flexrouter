@@ -111,13 +111,18 @@ Two ways to stretch it further:
 
 ## Install
 
-Not on PyPI yet — install from GitHub for now:
+Not on PyPI yet — install from GitHub for now (the portfolio's `pip install flexrouter` only works after a PyPI publish):
 
 ```bash
 pip install git+https://github.com/notnotnotnoone/flexrouter.git
 ```
 
-Requires Python 3.11+.
+Requires Python 3.11+. Isolated install:
+
+```bash
+pipx install git+https://github.com/notnotnotnoone/flexrouter.git
+# or: uvx --from git+https://github.com/notnotnotnoone/flexrouter.git flexrouter doctor
+```
 
 ## Where your settings live
 
@@ -130,7 +135,7 @@ The settings file is called `config.yaml` and lives in a folder flexrouter picks
 
 If you want it somewhere else, set the `FLEXROUTER_HOME` environment variable to the folder you want, and flexrouter will use that instead.
 
-The first time flexrouter runs, it creates this folder and writes a starter `config.yaml` into it, with an empty list of models. You then fill it in yourself, by editing that file.
+The first time flexrouter runs, it creates this folder and writes a starter `config.yaml` into it, with an empty list of models and a commented Ollama example (no signup needed). You then fill it in yourself, by editing that file — or skip the file entirely with `flexrouter dashboard` below.
 
 To see exactly where things are on your machine, and which key each provider will use, run:
 
@@ -148,6 +153,19 @@ If a change you made from the dashboard ever stops flexrouter from reading your 
 If you're moving from an older, per-project settings file, see [Moving from an older setup](#moving-from-an-older-setup) below — flexrouter does not do this move for you automatically.
 
 ## Quickstart
+
+Pick one — no-signup local first, or free-tier cloud:
+
+**A. No signup (Ollama local):** install [Ollama](https://ollama.com), then:
+
+```bash
+ollama pull llama3.2:3b
+flexrouter dashboard
+```
+
+Uncomment the Ollama example at the top of your starter `config.yaml` (see `flexrouter doctor` for its path), or add it from the dashboard. No API key needed — judges and new users can try in 2 minutes.
+
+**B. Free-tier cloud:**
 
 **1. Start it:**
 
