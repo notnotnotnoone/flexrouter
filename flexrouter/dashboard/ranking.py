@@ -1,4 +1,4 @@
-"""Stage 8 (PLAN-V2.md) - ranking models with an AI, the copy-paste way.
+"""Stage 8 (docs/agents/PLAN-V2.md) - ranking models with an AI, the copy-paste way.
 
 Builds a ready-made prompt from the current model list plus whatever
 benchmark material the owner supplies, and parses the answer pasted back

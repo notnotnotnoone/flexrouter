@@ -108,7 +108,7 @@ jobs:
 
             Rules:
               - Edit only those six files. Never touch docs/adr, docs/agents,
-                docs/archive, docs/superpowers, CHANGELOG.md, CONTEXT.md, or
+                docs/archive, docs/superpowers, CHANGELOG.md, or
                 any code.
               - Change only what the diff actually affects. Do not rewrite,
                 restyle, or reorganise text that is still correct.
