@@ -21,8 +21,10 @@ STARTER_CONFIG = """\
 # Your API keys do NOT belong in here. They live in keys.json next door,
 # locked to your user account. Add one with:  flexrouter keys add <provider>
 #
-# Fastest try (no signup): install Ollama, pull a tiny model, then point
-# flexrouter at it. Example — uncomment to use:
+# Offline fallback (no signup): install Ollama, pull a tiny model, then
+# point flexrouter at it. This is the fallback that never rate-limits —
+# the point of flexrouter is stacking cloud free tiers (Groq, Cerebras,
+# Google AI Studio, OpenRouter free models). Example — uncomment to use:
 # providers:
 #   ollama:
 #     base_url: http://localhost:11434/v1

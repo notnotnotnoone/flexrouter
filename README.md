@@ -151,7 +151,7 @@ Two ways to stretch it further:
 pip install flexrouter
 ```
 
-Requires Python 3.11+. You were right, it IS on PyPI (2.3.2 latest) — the old "Not on PyPI yet" line was stale. Isolated install:
+Requires Python 3.11+. Isolated install:
 
 ```bash
 pipx install flexrouter
@@ -175,7 +175,7 @@ The settings file is called `config.yaml` and lives in a folder flexrouter picks
 
 If you want it somewhere else, set the `FLEXROUTER_HOME` environment variable to the folder you want, and flexrouter will use that instead.
 
-The first time flexrouter runs, it creates this folder and writes a starter `config.yaml` into it, with an empty list of models and a commented Ollama example (no signup needed). You then fill it in yourself, by editing that file — or skip the file entirely with `flexrouter dashboard` below.
+The first time flexrouter runs, it creates this folder and writes a starter `config.yaml` into it, with an empty list of models and a commented Ollama fallback example. You then fill it in yourself, by editing that file — or skip the file entirely with `flexrouter dashboard` below.
 
 To see exactly where things are on your machine, and which key each provider will use, run:
 
@@ -194,20 +194,11 @@ If you're moving from an older, per-project settings file, see [Moving from an o
 
 ## Quickstart
 
-Pick one — no-signup local first, or free-tier cloud:
+The point is stacking cloud free tiers — Ollama is the fallback that never rate-limits, not the main event:
 
-**A. No signup (Ollama local):** install [Ollama](https://ollama.com), then:
+**A. Free-tier cloud (the actual app):**
 
-```bash
-ollama pull llama3.2:3b
-flexrouter dashboard
-```
-
-Uncomment the Ollama example at the top of your starter `config.yaml` (see `flexrouter doctor` for its path), or add it from the dashboard. No API key needed — judges and new users can try in 2 minutes.
-
-**B. Free-tier cloud:**
-
-**1. Start it:**
+**1. Start it:
 
 ```bash
 flexrouter dashboard
@@ -227,6 +218,14 @@ This starts the service and opens `http://localhost:4891`. The Overview has a
 Anything that can talk to OpenAI's API can now talk to flexrouter: change its
 base address to `http://localhost:4891/v1` and use a bucket name (like `fast`)
 wherever it asks for a model. No flexrouter-specific code needed.
+
+**B. Offline fallback (Ollama local, no key):** install [Ollama](https://ollama.com), then:
+
+```bash
+ollama pull llama3.2:3b
+```
+
+Uncomment the Ollama fallback example at the top of your starter `config.yaml` (see `flexrouter doctor` for its path), or add it from the dashboard. Local models never rate-limit, so they catch requests when every cloud free tier is exhausted — lower quality, always available.
 
 Prefer to write the settings file by hand? The
 [Configuration Guide](docs/2-Configuration-Guide.md) has the YAML, and the
