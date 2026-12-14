@@ -7,12 +7,12 @@
 [![Tests](https://github.com/notnotnotnoone/flexrouter/actions/workflows/test.yml/badge.svg)](https://github.com/notnotnotnoone/flexrouter/actions/workflows/test.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
-[![Live Tour](https://img.shields.io/badge/live_tour-notnotnotnoone.github.io-0f172a?logo=githubpages&logoColor=white)](https://notnotnotnoone.github.io/)
+[![Live Tour](https://img.shields.io/badge/live_tour-notnotnotnoone.github.io%2Fflexrouter-0f172a?logo=githubpages&logoColor=white)](https://notnotnotnoone.github.io/flexrouter/)
 
 **Stack free-tier LLM APIs behind one OpenAI-compatible local endpoint.**<br />
 Automatic failover, multi-key rotation, daily spend caps, and a live dashboard — so your apps keep answering and your bill stays `$0`.
 
-[Quickstart](#quickstart) · [Interactive Tour](https://notnotnotnoone.github.io/) · [Dashboard](#dashboard) · [Free-Tier Stacking](#free-tier-stacking) · [How Routing Works](#how-routing-works) · [Reference](#reference)
+[Quickstart](#quickstart) · [Interactive Tour](https://notnotnotnoone.github.io/flexrouter/) · [Dashboard](#dashboard) · [Free-Tier Stacking](#free-tier-stacking) · [How Routing Works](#how-routing-works) · [Reference](#reference)
 
 ▶ **[Watch the 14-second failover demo](docs/assets/flexrouter-demo-readme.mp4)**
 
@@ -142,7 +142,7 @@ Two ways to stretch free tiers even further:
 
 ## Dashboard
 
-The API and web dashboard both run on port `4891` (interactive tour at [notnotnotnoone.github.io](https://notnotnotnoone.github.io/)).
+The API and web dashboard both run on port `4891` (interactive tour at [notnotnotnoone.github.io/flexrouter](https://notnotnotnoone.github.io/flexrouter/), source in [`site/`](site/)).
 
 <table>
   <tr>

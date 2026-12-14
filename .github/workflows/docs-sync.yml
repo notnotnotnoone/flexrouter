@@ -70,7 +70,7 @@ jobs:
           # The docs themselves and lock files are left out: Claude should see
           # what the code did, not its own earlier edits.
           git diff "$base..HEAD" -- . \
-            ':!docs' ':!README.md' ':!uv.lock' ':!*.lock' ':!.scratch' \
+            ':!docs' ':!README.md' ':!uv.lock' ':!*.lock' ':!.scratch' ':!site' \
             > .docs-sync/changes.diff
           wc -l .docs-sync/*
 

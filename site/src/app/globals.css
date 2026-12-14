@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "../styles/base.css";
+@import "../styles/buttons.css";
+@import "../styles/primitives.css";
+@import "../styles/site.css";
+@import "../styles/story.css";
+
+@theme {
+  --color-ground: #000000;
+  --color-panel: #070707;
+  --color-raise: #0e0e0e;
+  --color-rule: #1f1f1f;
+  --color-rule-2: #2e2e2e;
+  --color-cell-off: #141414;
+  --color-dot: #1c1c1c;
+  --color-ink: #f5f5f5;
+  --color-ink-2: #a3a3a3;
+  --color-ink-3: #6b7280;
+  --color-ink-4: #525252;
+  --color-green: #34d399;
+  --color-green-2: #6ee7b7;
+  --color-blue: #7dd3fc;
+  --color-violet: #a78bfa;
+  --color-warn: #fbbf24;
+  --color-hot: #fb923c;
+  --color-bad: #f87171;
+  --color-green-wash: rgba(52, 211, 153, 0.09);
+  --color-blue-wash: rgba(125, 211, 252, 0.08);
+  --color-violet-wash: rgba(167, 139, 250, 0.08);
+  --color-warn-wash: rgba(251, 191, 36, 0.09);
+  --color-hot-wash: rgba(251, 146, 60, 0.09);
+  --color-bad-wash: rgba(248, 113, 113, 0.09);
+
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "Cascadia Code", monospace;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-move: cubic-bezier(0.25, 1, 0.5, 1);
+}
